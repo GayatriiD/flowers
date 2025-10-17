@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Triotales offers handcrafted treasures including keychains, flowers, candles, and mirrors. Shop unique, personalized gifts made with love in India.">
+    <meta name="keywords" content="handmade, keychains, flowers, candles, mirrors, Triotales, India">
+    <meta property="og:title" content="Triotales - Handmade Treasures">
+    <meta property="og:description" content="Discover unique handcrafted treasures at Triotales. Shop personalized keychains, flowers, candles, and mirrors made with love in India.">
+    <meta property="og:image" content="path/to/og-image.jpg">
+    <meta property="og:url" content="https://www.triotales.com">
+    <title>Triotales - Handmade Treasures </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">✨ Triotales</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#offers">Special Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="fade-in">Welcome to Triotales</h1>
+                    <p class="fade-in">Handcrafted treasures that tell your unique story</p>
+                    <a href="#products" class="cta-button">Explore Our Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured" id="products">
+            <div class="container">
+                <h2 class="section-title slide-up">Our Handmade Collection</h2>
+                <div class="product-grid">
+                    <div class="product-card slide-up" onclick="openProductModal('keychains')">
+                        <div class="product-image">
+                            <img src="keychain.jpeg" alt="Handmade Keychain" loading="lazy">
+                        </div>
+                        <h3>Handmade Keychains</h3>
+                        <p class="product-description">Unique, personalized keychains crafted with premium materials and attention to detail.</p>
+                        <div class="rating" aria-label="5 out of 5 stars">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <ul class="product-features">
+                            <li>Customizable designs</li>
+                            <li>Durable materials</li>
+                            <li>Perfect for gifting</li>
+                        </ul>
+                        <div class="product-price">₹299 - ₹599</div>
+                        <button class="view-more" onclick="event.stopPropagation(); openProductModal('keychains')">View More</button>
+                    </div>
+
+                    <div class="product-card slide-up" onclick="openProductModal('flowers')">
+                        <div class="product-image">
+                            <img src="download.jpeg" alt="Handmade Flower" loading="lazy">
+                        </div>
+                        <h3>Handmade Flowers</h3>
+                        <p class="product-description">Beautiful artificial flowers that last forever, perfect for home decoration and special occasions.</p>
+                        <div class="rating" aria-label="5 out of 5 stars">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <ul class="product-features">
+                            <li>Long-lasting beauty</li>
+                            <li>Realistic appearance</li>
+                            <li>Various colors available</li>
+                        </ul>
+                        <div class="product-price">₹149 - ₹499</div>
+                        <button class="view-more" onclick="event.stopPropagation(); openProductModal('flowers')">View More</button>
+                    </div>
+
+                    <div class="product-card slide-up" onclick="openProductModal('candles')">
+                        <div class="product-image">
+                            <img src="candles.jpeg" alt="Scented Candle" loading="lazy">
+                        </div>
+                        <h3>Scented Candles</h3>
+                        <p class="product-description">Hand-poured candles with natural fragrances to create the perfect ambiance for any mood.</p>
+                        <div class="rating" aria-label="5 out of 5 stars">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <ul class="product-features">
+                            <li>Natural soy wax</li>
+                            <li>Essential oil fragrances</li>
+                            <li>40+ hour burn time</li>
+                        </ul>
+                        <div class="product-price">₹399 - ₹799</div>
+                        <button class="view-more" onclick="event.stopPropagation(); openProductModal('candles')">View More</button>
+                    </div>
+
+                    <div class="product-card slide-up" onclick="openProductModal('mirrors')">
+                        <div class="product-image">
+                            <img src="mirror.jpeg" alt="Artistic Mirror" loading="lazy">
+                        </div>
+                        <h3>Artistic Mirrors</h3>
+                        <p class="product-description">Mirrors with beautiful hand-drawn designs that add elegance and personality to any space.</p>
+                        <div class="rating" aria-label="5 out of 5 stars">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <ul class="product-features">
+                            <li>Hand-drawn artwork</li>
+                            <li>High-quality mirrors</li>
+                            <li>Custom designs available</li>
+                        </ul>
+                        <div class="product-price">₹799 - ₹1,999</div>
+                        <button class="view-more" onclick="event.stopPropagation(); openProductModal('mirrors')">View More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="offers" id="offers">
+            <div class="container">
+                <div class="offer-content">
+                    <h2 class="section-title" style="color: var(--cream-white);">Special Offers</h2>
+                    <div class="offer-grid">
+                        <div class="offer-card">
+                            <h3>🎁 Buy 2 Get 1 Free</h3>
+                            <p>On all handmade flowers! Perfect for gifting or decorating multiple rooms with beautiful blooms.</p>
+                            <div class="offer-discount">Limited Time Only</div>
+                        </div>
+                        <div class="offer-card">
+                            <h3>🕯️ Candle Bundle Deal</h3>
+                            <p>Get 3 scented candles for ₹999 only! Mix and match your favorite fragrances from our collection.</p>
+                            <div class="offer-discount">Save ₹198</div>
+                        </div>
+                        <div class="offer-card">
+                            <h3>🎨 Custom Design 20% Off</h3>
+                            <p>Personalize your keychains and mirrors with custom designs. Express your creativity at special prices.</p>
+                            <div class="offer-discount">This Week Only</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()" aria-label="Close modal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📧 <a href="triotales@gmail.com" style="color: white;">triotales@gmail.com</a></p>
+                    <p>📱 +91 98765 43210</p>
+                    <p>📍 Dibrugarh, Assam, India</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Promise</h3>
+                    <p>✨ Handcrafted with love</p>
+                    <p>🚚 Fast & secure delivery</p>
+                    <p>💝 Perfect for gifting</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Policies</h3>
+                    <p>🔄 Easy returns</p>
+                    <p>🔒 Secure payments</p>
+                    <p>📋 Terms & conditions</p>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="#" title="Instagram" aria-label="Instagram">📷</a>
+                <a href="#" title="WhatsApp" aria-label="WhatsApp">💬</a>
+            </div>
+            <p>&copy; 2025 Triotales. All rights reserved. Made with 💖 in India</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Product modal data
+        const productData = {
+            keychains: {
+                title: 'Handmade Keychains',
+                image: 'path/to/keychain.jpg',
+                alt: 'Handmade Keychain',
+                description: 'Our handmade keychains are crafted with premium materials and can be customized to your preferences. Each piece is unique and made with attention to detail.',
+                features: [
+                    'Made from high-quality materials',
+                    'Customizable with names, initials, or designs',
+                    'Perfect for personal use or gifting',
+                    'Durable and long-lasting',
+                    'Available in multiple colors and styles'
+                ],
+                materials: [
+                    'Premium leather and fabric',
+                    'Stainless steel rings',
+                    'Non-toxic dyes and paints',
+                    'Eco-friendly materials'
+                ],
+                price: '₹299 - ₹599',
+                delivery: '3-5 business days'
+            },
+            flowers: {
+                title: 'Handmade Flowers',
+                image: 'path/to/flower.jpg',
+                alt: 'Handmade Flower',
+                description: 'Beautiful artificial flowers that bring lasting beauty to your space. Perfect for home decoration, weddings, or as thoughtful gifts.',
+                features: [
+                    'Realistic appearance and texture',
+                    'Never wilt or fade',
+                    'Available in various colors',
+                    'Perfect for all seasons',
+                    'Easy to clean and maintain'
+                ],
+                materials: [
+                    'High-quality silk and satin',
+                    'Natural-looking stems',
+                    'Colorfast dyes',
+                    'Eco-friendly materials'
+                ],
+                price: '₹149 - ₹499',
+                delivery: '2-4 business days'
+            },
+            candles: {
+                title: 'Scented Candles',
+                image: 'path/to/candle.jpg',
+                alt: 'Scented Candle',
+                description: 'Hand-poured scented candles made with natural soy wax and essential oils. Create the perfect ambiance for relaxation and comfort.',
+                features: [
+                    '100% natural soy wax',
+                    'Essential oil fragrances',
+                    '40+ hour burn time',
+                    'Clean, smoke-free burning',
+                    'Reusable containers'
+                ],
+                materials: [
+                    'Natural soy wax',
+                    'Pure essential oils',
+                    'Cotton wicks',
+                    'Glass containers'
+                ],
+                price: '₹399 - ₹799',
+                delivery: '2-3 business days'
+            },
+            mirrors: {
+                title: 'Artistic Mirrors',
+                image: 'path/to/mirror.jpg',
+                alt: 'Artistic Mirror',
+                description: 'Unique mirrors featuring hand-drawn artwork. Each piece is a functional work of art that adds personality to your space.',
+                features: [
+                    'Hand-drawn original artwork',
+                    'High-quality mirror glass',
+                    'Custom designs available',
+                    'Various sizes available',
+                    'Ready to hang'
+                ],
+                materials: [
+                    'Premium mirror glass',
+                    'Non-toxic acrylic paints',
+                    'Sealed protective coating',
+                    'Sturdy backing material'
+                ],
+                price: '₹799 - ₹1,999',
+                delivery: '5-7 business days'
+            }
+        };
+         function openProductModal(productType) {
+            const modal = document.getElementById('productModal');
+            const modalContent = document.getElementById('modalContent');
+            const product = productData[productType];
+
+            modalContent.innerHTML = `
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <img src="${product.image}" alt="${product.alt}" style="width: 100%; max-height: 200px; object-fit: cover; border-radius: 15px; margin-bottom: 1rem;">
+                    <h2 style="color: var(--soft-gray); margin-bottom: 1rem;">${product.title}</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 2rem;">${product.description}</p>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div>
+                        <h3 style="color: var(--soft-pink); margin-bottom: 1rem;">✨ Features</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            ${product.features.map(feature => `<li style="margin: 0.5rem 0; color: var(--charcoal-dark);">• ${feature}</li>`).join('')}
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 style="color: var(--soft-pink); margin-bottom: 1rem;">🔧 Materials</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            ${product.materials.map(material => `<li style="margin: 0.5rem 0; color: var(--charcoal-dark);">• ${material}</li>`).join('')}
+                        </ul>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--very-light-pink);">
+                    <div style="font-size: 1.5rem; font-weight: bold; color: var(--soft-pink); margin-bottom: 1rem;">
+                        ${product.price}
+                    </div>
+                    <div style="font-size: 1rem; color: var(--charcoal-dark); margin-bottom: 2rem;">
+                        Delivery: ${product.delivery}
+                    </div>
+                    <button class="view-more" onclick="openProductModal('${productType}')">
+                        View More
+                    </button>
+                </div>
+            `;
+
+            modal.style.display = 'block';
+        }
+        function closeModal() {
+            const modal = document.getElementById('productModal');
+            modal.style.display = 'none';
+        }
+    </script>
+</body>
+</html>
